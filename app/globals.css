@@ -10,6 +10,58 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+
+  --color-on-primary-fixed: #410000;
+  --color-on-surface: #e2e2e5;
+  --color-secondary-fixed: #e2e2e5;
+  --color-outline: #aa8984;
+  --color-surface-container-low: #1a1c1e;
+  --color-tertiary-fixed-dim: #ffba20;
+  --color-surface-tint: #ffb4a9;
+  --color-on-secondary-fixed: #1a1c1e;
+  --color-inverse-surface: #e2e2e5;
+  --color-inverse-primary: #b62319;
+  --color-primary-fixed-dim: #ffb4a9;
+  --color-error-container: #93000a;
+  --color-on-primary-fixed-variant: #930102;
+  --color-surface: #0F1113;
+  --color-on-tertiary-container: #eaa800;
+  --color-surface-dim: #121416;
+  --color-surface-container-high: #282a2c;
+  --color-on-error-container: #ffdad6;
+  --color-error: #ffb4ab;
+  --color-on-secondary: #2f3133;
+  --color-tertiary-fixed: #ffdea8;
+  --color-secondary-container: #454749;
+  --color-primary-container: #920002;
+  --color-on-primary-container: #ff9889;
+  --color-on-tertiary: #412d00;
+  --color-secondary-fixed-dim: #c6c6c9;
+  --color-secondary: #c6c6c9;
+  --color-on-error: #690005;
+  --color-surface-bright: #38393c;
+  --color-surface-container-lowest: #0c0e10;
+  --color-on-secondary-container: #b4b5b7;
+  --color-surface-variant: #333537;
+  --color-on-secondary-fixed-variant: #454749;
+  --color-on-background: #e2e2e5;
+  --color-primary: #ffb4a9;
+  --color-surface-container-highest: #333537;
+  --color-on-tertiary-fixed-variant: #5e4200;
+  --color-tertiary-container: #5d4100;
+  --color-surface-container: #1e2022;
+  --color-on-tertiary-fixed: #271900;
+  --color-primary-fixed: #ffdad5;
+  --color-on-primary: #690001;
+  --color-tertiary: #ffba20;
+  --color-outline-variant: #5b403c;
+  --color-on-surface-variant: #e3beb8;
+  --color-inverse-on-surface: #2f3133;
+
+  --radius-none: 0px;
+  --radius-DEFAULT: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -77,4 +129,14 @@ body {
 
 .glow-line {
   filter: drop-shadow(0 0 5px rgba(146, 0, 2, 0.8));
+}
+
+
+.glow-input:focus-within {
+  box-shadow: 0 0 15px rgba(146, 0, 2, 0.15);
+}
+
+.industrial-bg {
+  background-image: radial-gradient(circle at 2px 2px, #1A1C1E 1px, transparent 0);
+  background-size: 40px 40px;
 }
