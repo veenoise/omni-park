@@ -24,3 +24,57 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.technical-label {
+  font-family: 'JetBrains Mono', monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.scanline-overlay {
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.1) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.03), rgba(0, 255, 0, 0.01), rgba(0, 0, 255, 0.03));
+  background-size: 100% 2px, 3px 100%;
+  pointer-events: none;
+}
+
+.mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.industrial-glass {
+  background: rgba(51, 53, 55, 0.4);
+  backdrop-filter: blur(20px);
+}
+
+.crimson-gradient {
+  background: linear-gradient(45deg, #ffb4a9 0%, #920002 100%);
+}
+
+.peak-chart-gradient {
+  background: linear-gradient(180deg, rgba(146, 0, 2, 0.4) 0%, rgba(26, 28, 30, 0) 100%);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #121416;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #282a2c;
+}
+
+.chart-grid-line {
+  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 4.16% 100%;
+}
+
+.glow-line {
+  filter: drop-shadow(0 0 5px rgba(146, 0, 2, 0.8));
+}
